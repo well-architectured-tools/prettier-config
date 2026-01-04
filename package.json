@@ -1,0 +1,23 @@
+{
+  "name": "@well-architectured-tools/prettier-config",
+  "version": "1.0.0",
+  "description": "Prettier Config",
+  "keywords": [
+    "prettier",
+    "config"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Andrey Korovin",
+    "email": "misticwonder@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/well-architectured-tools/prettier-config.git"
+  },
+  "homepage": "https://github.com/well-architectured-tools/prettier-config#readme",
+  "scripts": {
+    "patch": "npm version patch",
+    "deploy": "npm publish --access=public"
+  }
+}
